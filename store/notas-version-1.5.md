@@ -10,6 +10,9 @@
     ninguna pantalla recibía). Ahora `MainActivity` la acepta en el manifiesto, la app se abre y muestra la tarjeta
     de la alerta abierta arriba de todo.
   - Funciona con la app abierta, en segundo plano o cerrada (probado en el emulador).
+- **Obras de la Ciudad:** la app muestra las obras del TramBus (6 obras, con sus tramos cortados en el mapa) que
+  publica la Ciudad en "Cortes y desvíos por obra". Las baja la acción de GitHub `obras.yml` dos veces por día (sin
+  Claude). Van al final de la lista como "Obra en curso desde …", sin hora, y no generan avisos.
 - Los nombres de las alertas del SMN son más cortos: "Alerta amarilla por calor extremo" en lugar de "… por
   temperaturas extremas calor - alerta amarilla" (cambio en la acción de GitHub; llega también a la 1.4).
 
@@ -36,5 +39,6 @@ No cambian: no hay permisos ni datos nuevos.
 <es-419>
 • Al tocar un aviso se abre la app en ese corte o en esa alerta del SMN.
 • El botón de avisos ahora es un interruptor: tocalo para desactivar o volver a activar los avisos.
+• Ahora también se ven las obras de la Ciudad que cortan calles, como las del TramBus.
 </es-419>
 ```
