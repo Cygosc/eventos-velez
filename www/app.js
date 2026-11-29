@@ -764,6 +764,38 @@ $("#btn-avisos").addEventListener("click", async () => {
   avisarAlertas();
 });
 
+// Al tocar una notificación se abre la app: la de un corte selecciona el evento en el mapa y la de una alerta del SMN
+// abre su tarjeta. Si la app estaba cerrada, se muestra cuando terminan de cargar los eventos o las alertas.
+let eventoTocado = null;
+let eventoFijado = null; // el de la notificación queda seleccionado aunque esté fuera del radio o los filtros
+let alertaTocada = false;
+function mostrarEventoTocado() {
+  if (!eventoTocado || !todos.length) return;
+  const ev = todos.find((e) => e.id === eventoTocado);
+  eventoTocado = null; // si el evento ya terminó no está en la lista y no se hace nada
+  if (!ev) return;
+  eventoFijado = ev.id;
+  seleccionar(ev, true);
+  $(".mapa-wrap").scrollIntoView({ behavior: "smooth" });
+}
+function mostrarAlertaTocada() {
+  const tarjeta = alertaTocada && $("#alertas details");
+  if (!tarjeta) return;
+  alertaTocada = false;
+  tarjeta.open = true;
+  tarjeta.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+if (LN) {
+  LN.addListener("localNotificationActionPerformed", ({ notification }) => {
+    eventoTocado = notification?.extra?.evento || null;
+    mostrarEventoTocado();
+  });
+}
+window.Capacitor?.Plugins?.Ajustes?.addListener?.("alertaTocada", () => {
+  alertaTocada = true;
+  mostrarAlertaTocada();
+});
+
 function idAviso(texto) {
   let h = 0;
   for (const ch of texto) h = (h * 31 + ch.charCodeAt(0)) | 0;
@@ -797,7 +829,7 @@ async function programarAvisosNativos(eventos) {
       if (cuando.getTime() <= ahora) continue;
       const id = idAviso(ev.id + cuando.toISOString());
       fin[id] = v.hasta.getTime();
-      lista.push({ id, title: titulo, body: textoAviso(ev), schedule: { at: cuando, allowWhileIdle: true } });
+      lista.push({ id, title: titulo, body: textoAviso(ev), schedule: { at: cuando, allowWhileIdle: true }, extra: { evento: ev.id } });
     }
   }
   // Android limita la cantidad de alarmas por app: se programan las 40 más próximas.
@@ -910,6 +942,7 @@ function dibujarAlertas() {
     L.polygon(a.poligonos, { color: c, weight: 1.5, fillColor: c, fillOpacity: 0.12, dashArray: a.corto ? "4 4" : null })
       .bindTooltip(esc(tituloAlerta(a))).addTo(capaAlertas).bringToBack();
   }
+  mostrarAlertaTocada();
 }
 
 async function cargarAlertas() {
@@ -1070,10 +1103,12 @@ function refrescar() {
     estado.textContent = `✅ No hay eventos cargados ${zona} en los próximos días.`;
   }
 
-  const sigue = seleccionado && visibles.find((e) => e.id === seleccionado.id);
+  const sigue = seleccionado && (visibles.find((e) => e.id === seleccionado.id) ||
+    (seleccionado.id === eventoFijado ? todos.find((e) => e.id === eventoFijado) : null));
   seleccionar(sigue || activos[0] || visibles[0] || null, false);
   avisar(avisables);
   dibujarAlertas();
+  mostrarEventoTocado();
 }
 
 // ===================== Publicidad y aportes =====================

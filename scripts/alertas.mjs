@@ -45,6 +45,13 @@ const decodificar = (s) => (s || "")
 const tag = (xml, nombre) => decodificar(xml.match(new RegExp(`<(?:cap:)?${nombre}>([\\s\\S]*?)</(?:cap:)?${nombre}>`))?.[1]);
 const todas = (xml, nombre) => [...xml.matchAll(new RegExp(`<(?:cap:)?${nombre}>([\\s\\S]*?)</(?:cap:)?${nombre}>`, "g"))].map((m) => m[1]);
 
+// "Temperaturas extremas calor - alerta amarilla" → "Calor extremo": sin el nivel (va aparte) y más corto.
+function nombreEvento(e) {
+  const t = e.replace(/\s*-\s*(alerta|aviso)\b.*$/i, "").trim().toLowerCase()
+    .replace(/^temperaturas extremas (calor|fr[ií]o)$/, (_, c) => `${c.startsWith("c") ? "calor" : "frío"} extremo`);
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+
 function dentro([lat, lon], poli) {
   let adentro = false;
   for (let i = 0, j = poli.length - 1; i < poli.length; j = i++) {
@@ -86,7 +93,7 @@ function leerCap(xml, url) {
   const evento = tag(info, "event"), titulo = tag(info, "headline") || evento;
   const corto = url.includes("avisocortoplazo");
   return {
-    evento: evento.charAt(0).toUpperCase() + evento.slice(1).toLowerCase(),
+    evento: nombreEvento(evento),
     nivel: nivelDe(`${titulo} ${evento}`, tag(info, "severity")),
     titulo, corto,
     descripcion: tag(info, "description"),
