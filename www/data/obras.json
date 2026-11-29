@@ -1,0 +1,880 @@
+{
+  "actualizado": "2026-11-29",
+  "fuente": [
+    "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra"
+  ],
+  "eventos": [
+    {
+      "id": "obra-trambus-av-honorio-pueyrredon",
+      "titulo": "Obras en Av. Honorio Pueyrredón (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. Honorio Pueyrredón (4 tramos)",
+        "barrio": "",
+        "lat": -34.599704,
+        "lon": -58.451457
+      },
+      "inicio": "2026-01-15T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Av. Honorio Pueyrredón",
+          "tramo": "entre Luis Beláustegui y Remedios de Escalada de San Martin: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.601105,
+              -58.451148
+            ],
+            [
+              -34.601671,
+              -58.450644
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Honorio Pueyrredón",
+          "tramo": "entre Tres Arroyos y Galicia: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.603009,
+              -58.449407
+            ],
+            [
+              -34.603727,
+              -58.448743
+            ]
+          ]
+        },
+        {
+          "calle": "Metrobús Av. Juan B. Justo",
+          "tramo": "entre Av. Honorio Pueyrredón y Av. Warnes: Reducción del Metrobús sentido Av. Honorio Pueyrredón. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.599704,
+              -58.451457
+            ],
+            [
+              -34.599425,
+              -58.451044
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Honorio Pueyrredón",
+          "tramo": "entre Galicia y Luis Viale: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.604043,
+              -58.448465
+            ],
+            [
+              -34.60454,
+              -58.448001
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2026-01-15T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    },
+    {
+      "id": "obra-trambus-av-la-plata",
+      "titulo": "Obras en Av. La Plata (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. La Plata (11 tramos)",
+        "barrio": "",
+        "lat": -34.622259,
+        "lon": -58.42777
+      },
+      "inicio": "2025-12-01T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Balbastro y Saraza: Reducción de un carril por sentido en el sector central. Afectación total en bocacalle",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.635795,
+              -58.424648
+            ],
+            [
+              -34.63668,
+              -58.424428
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Metán y Rondeau: Reducción de un carril por sentido en el sector central. No se afectan bocacalles",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.637194,
+              -58.42428
+            ],
+            [
+              -34.638001,
+              -58.424089
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Cobo y Cnel. Martiniano Chilavert: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.640355,
+              -58.423482
+            ],
+            [
+              -34.641086,
+              -58.423276
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Juan de Garay e Inclán: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.632505,
+              -58.425495
+            ],
+            [
+              -34.63363,
+              -58.425199
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Pavón y Av. Juan de Garay: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.631527,
+              -58.425765
+            ],
+            [
+              -34.632229,
+              -58.425576
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Juan B. Alberdi y Valle: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.622259,
+              -58.42777
+            ],
+            [
+              -34.623476,
+              -58.427529
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Guayaquil y Formosa: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.619593,
+              -58.428291
+            ],
+            [
+              -34.620585,
+              -58.428103
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Formosa y Av. Juan B. Alberdi: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.620847,
+              -58.42805
+            ],
+            [
+              -34.621946,
+              -58.427836
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre José Bonifacio y Av. Directorio: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.62572,
+              -58.427065
+            ],
+            [
+              -34.626938,
+              -58.426797
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Rivadavia y Chaco: Construcción de carriles exclusivos para el Sistema TramBus. Reducción de dos carriles sentido sur junto al cordón. Sin afectación de bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.615385,
+              -58.429276
+            ],
+            [
+              -34.61705,
+              -58.428897
+            ]
+          ]
+        },
+        {
+          "calle": "Av. La Plata",
+          "tramo": "entre Av. Directorio y Zuviria: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.62708,
+              -58.426752
+            ],
+            [
+              -34.628268,
+              -58.426483
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2025-12-01T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    },
+    {
+      "id": "obra-trambus-av-acoyte-y-av-rivadavia",
+      "titulo": "Obras en Av. Acoyte y Av. Rivadavia (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. Acoyte y Av. Rivadavia (3 tramos)",
+        "barrio": "",
+        "lat": -34.618409,
+        "lon": -58.436405
+      },
+      "inicio": "2026-02-15T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Formosa",
+          "tramo": "entre Viel y Doblas: Reducción sobre vereda. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.62105,
+              -58.432131
+            ],
+            [
+              -34.620997,
+              -58.431552
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Jose M. Moreno",
+          "tramo": "entre Av. Rivadavia y Rosario: Reducción de un carril por sentido en el sector central. Afectación parcial en bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.618409,
+              -58.436405
+            ],
+            [
+              -34.619246,
+              -58.435946
+            ]
+          ]
+        },
+        {
+          "calle": "Neuquén",
+          "tramo": "entre Hidalgo y Av. Acoyte: Construcción de parador lateral y carriles exclusivos para el Sistema TramBus. Reducción de un carril del cordón derecho. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.615958,
+              -58.438483
+            ],
+            [
+              -34.615969,
+              -58.437856
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2026-02-15T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    },
+    {
+      "id": "obra-trambus-av-dorrego-y-av-int-bullrich",
+      "titulo": "Obras en Av. Dorrego y Av. Int. Bullrich (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. Dorrego y Av. Int. Bullrich (2 tramos)",
+        "barrio": "",
+        "lat": -34.577476,
+        "lon": -58.426683
+      },
+      "inicio": "2026-07-15T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Av. Int. Bullrich",
+          "tramo": "entre Av. Santa Fe y Av. Cerviño (Sentido Norte): Reducción de dos carriles junto al cordón. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.577542,
+              -58.426465
+            ],
+            [
+              -34.576756,
+              -58.42602
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Int. Bullrich",
+          "tramo": "entre Av. Santa Fe y Av. Cerviño (Sentido Sur): Reducción de dos carriles junto al cordón. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.577476,
+              -58.426683
+            ],
+            [
+              -34.576664,
+              -58.42623
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2026-07-15T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    },
+    {
+      "id": "obra-trambus-av-saenz",
+      "titulo": "Obras en Av. Sáenz (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. Sáenz (12 tramos)",
+        "barrio": "",
+        "lat": -34.641674,
+        "lon": -58.416194
+      },
+      "inicio": "2026-02-01T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Vías FF.CC. y Av. Perito Moreno: Reducción de dos carriles sentido sur en el sector central. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.649241,
+              -58.416408
+            ],
+            [
+              -34.649505,
+              -58.416416
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Del Tigre y Dekay: Reducción de un carril por sentido en el sector central. Se afectan bocacalles de forma parcial.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.6454,
+              -58.416173
+            ],
+            [
+              -34.646164,
+              -58.416178
+            ]
+          ]
+        },
+        {
+          "calle": "Uspallata",
+          "tramo": "entre Pirovano y Trole: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.642309,
+              -58.419973
+            ],
+            [
+              -34.642223,
+              -58.419515
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Caseros",
+          "tramo": "entre Av. Boedo y Alzaga: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.638791,
+              -58.415625
+            ],
+            [
+              -34.638732,
+              -58.415298
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Caseros",
+          "tramo": "entre Treinta y Tres Orientales y Castro: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.639349,
+              -58.418931
+            ],
+            [
+              -34.639396,
+              -58.419188
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Caseros",
+          "tramo": "entre Av. La Plata y Muñiz: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.640015,
+              -58.422763
+            ],
+            [
+              -34.639971,
+              -58.422533
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Uspallata y Achala: Reducción de carriles en torno a la plazoleta. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.641674,
+              -58.416194
+            ],
+            [
+              -34.642048,
+              -58.41621
+            ],
+            [
+              -34.642056,
+              -58.416235
+            ],
+            [
+              -34.642058,
+              -58.416258
+            ],
+            [
+              -34.64165,
+              -58.416342
+            ],
+            [
+              -34.641641,
+              -58.416224
+            ],
+            [
+              -34.641674,
+              -58.416194
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Grito de Asencio y Av. Perito Moreno: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.649059,
+              -58.41617
+            ],
+            [
+              -34.648865,
+              -58.416166
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Echauri y Mom: Reducción de un carril junto al cordón sentido sur. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.657088,
+              -58.417164
+            ],
+            [
+              -34.656832,
+              -58.416778
+            ],
+            [
+              -34.656854,
+              -58.416694
+            ],
+            [
+              -34.657233,
+              -58.416707
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Almafuerte",
+          "tramo": "entre Andrés Ferreyra y José C. Paz: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.644658,
+              -58.413899
+            ],
+            [
+              -34.64509,
+              -58.414103
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sáenz",
+          "tramo": "entre Av. Amancio Alcorta y Dr. Domingo Cabred: Reducción de un carril junto al cordón sentido norte. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.657327,
+              -58.416267
+            ],
+            [
+              -34.65759,
+              -58.416272
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Almafuerte",
+          "tramo": "entre Los Patos y Dr. Prof. Pedro Chutro: Reducción de dos carriles junto al cordón. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.642514,
+              -58.412929
+            ],
+            [
+              -34.641922,
+              -58.41272
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2026-02-01T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    },
+    {
+      "id": "obra-trambus-av-costanera",
+      "titulo": "Obras en Av. Costanera (TramBus)",
+      "tipo": "corte",
+      "obra": true,
+      "ubicacion": {
+        "nombre": "Av. Costanera (10 tramos)",
+        "barrio": "",
+        "lat": -34.565888,
+        "lon": -58.418873
+      },
+      "inicio": "2026-03-01T00:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra",
+      "notas": "Inicio estimado por la Ciudad; no publica fecha de fin. Se muestra mientras la obra siga en el mapa oficial.",
+      "tramos": [
+        {
+          "calle": "Av. Costanera Rafael Obligado",
+          "tramo": "altura Punta Carrasco: Reducción de dos carriles en el sector central. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.565707,
+              -58.401372
+            ],
+            [
+              -34.566057,
+              -58.401185
+            ],
+            [
+              -34.566323,
+              -58.401093
+            ],
+            [
+              -34.566593,
+              -58.401025
+            ],
+            [
+              -34.566756,
+              -58.401007
+            ],
+            [
+              -34.567091,
+              -58.400981
+            ],
+            [
+              -34.567318,
+              -58.400974
+            ],
+            [
+              -34.567541,
+              -58.400966
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sarmiento",
+          "tramo": "y Av. Belisario Roldán: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.570958,
+              -58.411472
+            ],
+            [
+              -34.570593,
+              -58.41113
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sarmiento",
+          "tramo": "altura Playa de Infractores (Sentido sur): Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.567206,
+              -58.404767
+            ],
+            [
+              -34.567374,
+              -58.404338
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Sarmiento",
+          "tramo": "altura Playa de Infractores (Sentido norte): Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.566936,
+              -58.405831
+            ],
+            [
+              -34.567133,
+              -58.405474
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Costanera Rafael Obligado",
+          "tramo": "altura Club Pescadores: Reducción de dos carriles en el sector central. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.562645,
+              -58.405391
+            ],
+            [
+              -34.563313,
+              -58.40469
+            ],
+            [
+              -34.563523,
+              -58.404461
+            ],
+            [
+              -34.563647,
+              -58.404329
+            ],
+            [
+              -34.563735,
+              -58.40422
+            ],
+            [
+              -34.563795,
+              -58.404141
+            ],
+            [
+              -34.563969,
+              -58.403858
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Pres. Figueroa Alcorta",
+          "tramo": "y Av. Belisario Roldán: Reducción de dos carriles lado derecho. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.565888,
+              -58.418873
+            ],
+            [
+              -34.566221,
+              -58.41838
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Costanera Rafael Obligado",
+          "tramo": "entre Club Pescadores y Punta Carrasco: Reducción de dos carriles sentido Av. Sarmiento. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.56484,
+              -58.402409
+            ],
+            [
+              -34.564948,
+              -58.402253
+            ],
+            [
+              -34.56502,
+              -58.402143
+            ],
+            [
+              -34.564833,
+              -58.402425
+            ],
+            [
+              -34.564833,
+              -58.402428
+            ],
+            [
+              -34.56484,
+              -58.402409
+            ],
+            [
+              -34.565018,
+              -58.402142
+            ],
+            [
+              -34.565191,
+              -58.401936
+            ],
+            [
+              -34.565378,
+              -58.401745
+            ],
+            [
+              -34.565638,
+              -58.401534
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Dorrego",
+          "tramo": "entre Av. Pres. Figueroa Alcorta y AU. Illia: Reducción sobre vereda. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.564709,
+              -58.419171
+            ],
+            [
+              -34.564364,
+              -58.418742
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Costanera Rafael Obligado",
+          "tramo": "altura Club Pescadores: Reducción de carriles sentido Av. Sarmiento. No se afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.561708,
+              -58.40647
+            ],
+            [
+              -34.562649,
+              -58.405491
+            ]
+          ]
+        },
+        {
+          "calle": "Av. Costanera Rafael Obligado",
+          "tramo": "altura Arribos Nacionales: Reducción de dos carriles lado derecho. No afectan bocacalles.",
+          "tipo": "parcial",
+          "coords": [
+            [
+              -34.555615,
+              -58.413707
+            ],
+            [
+              -34.555933,
+              -58.413143
+            ]
+          ]
+        }
+      ],
+      "cortes": {
+        "desde": "2026-03-01T00:00:00-03:00",
+        "hasta": "2026-12-03T23:59:00-03:00"
+      }
+    }
+  ]
+}

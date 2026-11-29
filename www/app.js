@@ -89,9 +89,10 @@ async function traerJSON(nombre) {
 }
 
 async function cargarDatos() {
-  const [ev, lu] = await Promise.all([traerJSON("eventos-caba.json"), traerJSON("lugares.json")]);
+  // obras.json lo genera la acción de GitHub scripts/obras.mjs (obras largas de la Ciudad). Si falla, se sigue sin obras.
+  const [ev, lu, ob] = await Promise.all([traerJSON("eventos-caba.json"), traerJSON("lugares.json"), traerJSON("obras.json").catch(() => null)]);
   LUGARES = Object.fromEntries((lu.datos.lugares || []).map((l) => [l.id, l]));
-  return ev.datos.eventos || [];
+  return [...(ev.datos.eventos || []), ...(ob?.datos.eventos || [])];
 }
 
 async function traerPartidos() {
@@ -699,7 +700,7 @@ function mostrarReferencia(eventos) {
   info.classList.toggle("afectada", cerca.length > 0);
   info.innerHTML = cerca.length
     ? `🚧 ${ya.length ? `Ahora hay cortes a menos de 300 m de ${nombreZona}: ` : `${cerca.length === 1 ? "Un evento va a cortar" : cerca.length + " eventos van a cortar"} calles a menos de 300 m de ${nombreZona}: `}` +
-      (ya.length ? ya : cerca).map((e) => `<b>${esc(e.titulo)}</b> (${fmtCorto.format(e.ventana.desde)}${donde(e)})`).join(", ") + "."
+      (ya.length ? ya : cerca).map((e) => `<b>${esc(e.titulo)}</b> (${e.obra ? "obra en curso" : fmtCorto.format(e.ventana.desde)}${donde(e)})`).join(", ") + "."
     : `Ningún evento próximo corta calles a menos de 300 m de ${nombreZona}.`;
 }
 
@@ -979,7 +980,11 @@ async function avisarAlertas() {
 // ===================== Render =====================
 let todos = [], visibles = [], avisables = [], seleccionado = null, estadoCarga = {};
 
+// Las obras no tienen hora ni fecha de fin publicada: se muestra desde cuándo están.
+const fmtMesAnio = new Intl.DateTimeFormat("es-AR", { month: "long", year: "numeric", timeZone: TZ });
+const textoObra = (ev) => `Obra en curso desde ${fmtMesAnio.format(ev.inicio)} · sin fecha de fin publicada`;
 function textoVentana(ev) {
+  if (ev.obra) return textoObra(ev);
   const v = ev.ventana;
   return `${v.estimado ? "Cortes estimados" : "Cortes"}: ${fmtCorto.format(v.desde)} → ${fmtCorto.format(v.hasta)}`;
 }
@@ -1012,7 +1017,7 @@ function seleccionar(ev, centrar) {
   det.innerHTML = `
     <b>${TIPOS[ev.tipo].icono} ${esc(ev.titulo)}</b><br>
     ${ev.donde ? esc(ev.donde) + (ev.barrio ? ` · ${esc(ev.barrio)}` : "") + "<br>" : ""}
-    ${fmtDia.format(ev.inicio)}, ${ev.horaConfirmada ? fmtHora.format(ev.inicio) + " h" : "hora a confirmar"}<br>
+    ${ev.obra ? "" : `${fmtDia.format(ev.inicio)}, ${ev.horaConfirmada ? fmtHora.format(ev.inicio) + " h" : "hora a confirmar"}<br>`}
     ${textoVentana(ev)}
     ${ev.dist !== null ? `<br>A ${textoDist(ev.dist)} de ${esc(textoCercaDe(ev))}.` : ""}
     ${oficiales.length ? `<ul>${oficiales.map((c) => `<li><b>${esc(c.calle)}</b> ${esc(c.tramo)}${c.tipo === "parcial" ? " (parcial)" : ""}</li>`).join("")}</ul>` : ""}
@@ -1062,8 +1067,8 @@ function refrescar() {
       <div class="cuerpo">
         <div class="t">${esc(ev.titulo)}
           ${ev.confirmado === false ? '<span class="chip warn">a confirmar</span>' : ""}
-          ${!ev.horaConfirmada ? '<span class="chip">hora a definir</span>' : ""}</div>
-        <div class="f">${fmtDia.format(ev.inicio)}${ev.horaConfirmada ? " · " + fmtHora.format(ev.inicio) + " h" : ""}
+          ${!ev.horaConfirmada && !ev.obra ? '<span class="chip">hora a definir</span>' : ""}</div>
+        <div class="f">${ev.obra ? "Obra" : fmtDia.format(ev.inicio)}${ev.horaConfirmada ? " · " + fmtHora.format(ev.inicio) + " h" : ""}
           ${ev.donde ? " · " + esc(ev.donde) : ""}${ev.dist !== null ? ` · <span class="dist">${textoDist(ev.dist)}${varios() ? " de " + esc(ev.distLugar) : ""}</span>` : ""}</div>
         <div class="c">${textoVentana(ev)}</div>
       </div>`;
@@ -1086,7 +1091,8 @@ function refrescar() {
   // Estado general
   const estado = $("#estado");
   const ahora = Date.now();
-  const activos = visibles.filter((e) => e.ventana.desde <= ahora && e.ventana.hasta >= ahora);
+  // Las obras duran meses: en el estado de arriba solo cuentan si se está filtrando cerca de un lugar.
+  const activos = visibles.filter((e) => e.ventana.desde <= ahora && e.ventana.hasta >= ahora && (!e.obra || radio));
   const proximo = visibles.find((e) => e.ventana.desde > ahora);
   estado.className = "estado";
   if (activos.length) {
@@ -1184,7 +1190,8 @@ async function iniciar() {
   todos = [...manuales, ...partidos]
     .map(normalizar)
     .filter((e) => e.ventana.hasta >= ahora && e.inicio.getTime() <= limite)
-    .sort((a, b) => a.ventana.desde - b.ventana.desde);
+    // Las obras (duran meses) van al final de la lista, después de los eventos con fecha.
+    .sort((a, b) => !!a.obra - !!b.obra || a.ventana.desde - b.ventana.desde);
   refrescar();
 }
 

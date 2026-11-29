@@ -20,6 +20,10 @@ Los PARTIDOS de los equipos porteños de local los trae sola desde ESPN: **no lo
 
 Solo dentro de CABA (no Gran Buenos Aires).
 
+Las obras largas que la Ciudad publica en sus mapas oficiales (hoy, las del TramBus en
+buenosaires.gob.ar/gcaba_historico/cortes-y-desvios-por-obra) las carga sola una acción de GitHub en
+`www/data/obras.json`: **no las cargues** en `eventos-caba.json` ni toques `obras.json`.
+
 ## Formato
 
 Lugares conocidos: `www/data/lugares.json` (campos `id`, `nombre`, `tipo`, `lat`, `lon` y `cortes` = perímetro

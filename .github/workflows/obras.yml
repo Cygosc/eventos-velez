@@ -1,0 +1,42 @@
+# Una vez por día baja las obras de larga duración que la Ciudad publica en sus mapas oficiales (hoy, las del TramBus)
+# y, si cambiaron, actualiza www/data/obras.json en main. La app lo descarga desde raw.githubusercontent.com. No usa Claude.
+# Si falla (la página o los mapas no responden), GitHub le manda el aviso de "workflow failed" al dueño del repo
+# y la app sigue mostrando el último obras.json.
+name: Obras de la Ciudad
+
+on:
+  schedule:
+    # 06:37 y 18:37 de Buenos Aires (09:37 y 21:37 UTC). Minuto poco usado: GitHub demora las tareas en punto.
+    - cron: "37 9,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: obras
+  cancel-in-progress: false
+
+jobs:
+  obras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Bajar las obras
+        run: node scripts/obras.mjs www/data/obras.json
+
+      - name: Subir si cambiaron
+        run: |
+          git add www/data/obras.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Obras de la Ciudad $(TZ=America/Argentina/Buenos_Aires date '+%F %H:%M')"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 5; done
+          exit 1
