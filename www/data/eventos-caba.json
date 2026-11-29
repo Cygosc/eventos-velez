@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-29",
   "eventos": [
-    {
-      "id": "maria-becerra-2026-11-26",
-      "titulo": "María Becerra",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-11-26T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/maria-becerra-en-movistar-arena/",
-      "notas": "Quimera Tour 360°. Fecha también en Basket Mag y Seatpick. Hora no oficial."
-    },
     {
       "id": "maria-becerra-2026-11-27",
       "titulo": "María Becerra",
