@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-12-01",
   "eventos": [
-    {
-      "id": "maria-becerra-2026-11-27",
-      "titulo": "María Becerra",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-11-27T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/maria-becerra-en-movistar-arena/",
-      "notas": "Quimera Tour 360°. Fecha también en Basket Mag y Seatpick. Hora no oficial."
-    },
-    {
-      "id": "eros-ramazzotti-2026-11-28",
-      "titulo": "Eros Ramazzotti",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-11-28T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/eros-ramazzotti-en-movistar-arena/",
-      "notas": "Una Storia Importante World Tour. Hora sin confirmar: Indie Hoy y Buenamúsica dicen 19:00, Eventworld 21:00."
-    },
     {
       "id": "ed-sheeran-2026-11-29",
       "titulo": "Ed Sheeran",
@@ -127,22 +105,22 @@
       "titulo": "Ángela Torres",
       "tipo": "recital",
       "lugar": "movistar",
-      "inicio": "2026-12-08T21:00:00-03:00",
+      "inicio": "2026-12-08T19:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://www.songkick.com/es/concerts/43257705-angela-torres-at-movistar-arena",
-      "notas": "Hora no oficial."
+      "confirmado": true,
+      "fuente": "https://indiehoy.com/agenda/angela-torres-en-movistar-arena/",
+      "notas": "Gira No Me Olvides, primer Movistar Arena (8 y 9/12). Indie Hoy: 19 h; también Songkick y Crónica. Hora no oficial."
     },
     {
       "id": "angela-torres-2026-12-09",
       "titulo": "Ángela Torres",
       "tipo": "recital",
       "lugar": "movistar",
-      "inicio": "2026-12-09T21:00:00-03:00",
+      "inicio": "2026-12-09T19:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://www.songkick.com/es/concerts/43257707-angela-torres-at-movistar-arena",
-      "notas": "Hora no oficial."
+      "confirmado": true,
+      "fuente": "https://indiehoy.com/agenda/angela-torres-en-movistar-arena/",
+      "notas": "Gira No Me Olvides, primer Movistar Arena (8 y 9/12). Indie Hoy: 19 h; también Songkick y Crónica. Hora no oficial."
     },
     {
       "id": "deep-purple-2026-12-10",
