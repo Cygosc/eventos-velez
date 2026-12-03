@@ -1,6 +1,8 @@
 # Manda un mail con el resultado de la tarea en la nube que actualiza los eventos (martes, jueves y domingo).
 # - Cuando la tarea sube tareas/estado.json: mail "terminó bien" o el detalle del error.
-# - A las 11:30 de Argentina de esos días revisa que la tarea haya corrido; si no subió el estado de hoy, avisa.
+# - A las 11:30 de Argentina de esos días revisa que la tarea haya corrido; si no subió el estado de ese día, avisa.
+#   GitHub a veces demora el control muchas horas (hasta el día siguiente): por eso compara con el último martes,
+#   jueves o domingo y no con la fecha en que corre.
 # Secretos del repositorio (Settings → Secrets and variables → Actions):
 #   MAIL_USUARIO  cuenta de Gmail que envía el mail
 #   MAIL_CLAVE    contraseña de aplicación de esa cuenta (no la contraseña normal)
@@ -12,7 +14,7 @@ on:
     branches: [main]
     paths: [tareas/estado.json]
   schedule:
-    - cron: "30 14 * * 0,2,4"
+    - cron: "37 14 * * 0,2,4"
   workflow_dispatch:
 
 jobs:
@@ -25,6 +27,11 @@ jobs:
         id: msg
         run: |
           hoy=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          # Último día de la rutina (domingo, martes o jueves) hasta hoy, por si el control llega atrasado.
+          for i in 0 1 2; do
+            dia=$(date -d "$hoy -$i day" +%F)
+            case $(date -d "$dia" +%u) in 2|4|7) break ;; esac
+          done
           run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           rutina="https://claude.ai/code/routines/trig_01V7BJYTjMoA7Diitia9djeV"
           enviar=true
@@ -39,11 +46,11 @@ jobs:
           fi
 
           if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-            if [ "$fecha" = "$hoy" ]; then
+            if [[ "$fecha" > "$dia" || "$fecha" = "$dia" ]]; then
               enviar=false   # ya se mandó el mail cuando la tarea subió el estado
             else
-              asunto="Cortes CABA: la actualización del $hoy no corrió"
-              cuerpo="La tarea en la nube no subió su resultado hoy ($hoy). El último resultado es del ${fecha:-(sin fecha)}.
+              asunto="Cortes CABA: la actualización del $dia no corrió"
+              cuerpo="La tarea en la nube no subió su resultado del $dia. El último resultado es del ${fecha:-(sin fecha)}.
 
           Puede que la rutina no haya arrancado, que se haya cortado a mitad de camino o que el push haya fallado.
           Revisá las ejecuciones de la rutina: $rutina"
