@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03",
   "eventos": [
-    {
-      "id": "ed-sheeran-2026-11-29",
-      "titulo": "Ed Sheeran",
-      "tipo": "recital",
-      "lugar": "huracan",
-      "inicio": "2026-11-29T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.riotimesonline.com/ed-sheeran-buenos-aires-2026-estadio-huracan-november-29/",
-      "notas": "LOOP Tour. Inicio 21:00 según la boletería (Livepass); horario de puertas sin publicar."
-    },
-    {
-      "id": "omar-courtz-2026-11-30",
-      "titulo": "Omar Courtz",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-11-30T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/omar-courtz-movistar-arena-argentina/",
-      "notas": "Indie Hoy y Karlobag listan 30/11, 2, 3 y 4/12 en Movistar Arena (agotados según Indie Hoy). Horarios no oficiales y contradictorios."
-    },
     {
       "id": "babymetal-2026-12-01",
       "titulo": "Babymetal",
@@ -61,11 +39,11 @@
       "titulo": "Omar Courtz",
       "tipo": "recital",
       "lugar": "movistar",
-      "inicio": "2026-12-04T19:00:00-03:00",
+      "inicio": "2026-12-04T20:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": true,
       "fuente": "https://indiehoy.com/agenda/omar-courtz-movistar-arena-argentina/",
-      "notas": "Hora no oficial; las agendas difieren."
+      "notas": "Indie Hoy: 20 h (Karlobag dice 19 h). Hora no oficial."
     },
     {
       "id": "daniel-caesar-2026-12-05",
@@ -143,6 +121,17 @@
       "confirmado": true,
       "fuente": "https://indiehoy.com/agenda/mana-argentina-river-2026-entradas/",
       "notas": "Vivir Sin Aire Tour, única fecha en Argentina. 21 h según AllAccess (ticketera oficial), vía Indie Hoy y Rio Times. También La Nación."
+    },
+    {
+      "id": "airbag-2026-12-11",
+      "titulo": "Airbag",
+      "tipo": "recital",
+      "lugar": "river",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/airbag-vuelve-a-river-cuando-y-donde-comprar-las-entradas-para-su-sexto-show/",
+      "notas": "Sexto show en River, reprogramado del 31/10 al 11/12 según Crónica; preventa BBVA. Hora sin publicar (21 h estimada)."
     },
     {
       "id": "slayer-2026-12-14",
