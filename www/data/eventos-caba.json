@@ -1,39 +1,6 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-06",
   "eventos": [
-    {
-      "id": "babymetal-2026-12-01",
-      "titulo": "Babymetal",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-01T19:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.eventworld.com/babymetal-buenos-aires-tickets-01-12-2026/event/409471",
-      "notas": "Gira mundial 2026. También en Indie Hoy. 19:00 según Eventworld; hora no oficial."
-    },
-    {
-      "id": "omar-courtz-2026-12-02",
-      "titulo": "Omar Courtz",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-02T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/omar-courtz-movistar-arena-argentina/",
-      "notas": "Hora no oficial; las agendas difieren."
-    },
-    {
-      "id": "omar-courtz-2026-12-03",
-      "titulo": "Omar Courtz",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-03T20:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/omar-courtz-movistar-arena-argentina/",
-      "notas": "Hora no oficial; las agendas difieren."
-    },
     {
       "id": "omar-courtz-2026-12-04",
       "titulo": "Omar Courtz",
@@ -145,6 +112,17 @@
       "notas": "Reign in Blood 40 aniversario, único show en Argentina. También en Tiempo Argentino, Indie Hoy y Blabbermouth. 21 h según listados."
     },
     {
+      "id": "lali-miranda-bom-2026-12-17",
+      "titulo": "Lali y Miranda! (BOM)",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+    },
+    {
       "id": "dante-gebel-2026-12-18",
       "titulo": "Dante Gebel",
       "tipo": "evento",
@@ -154,6 +132,28 @@
       "confirmado": false,
       "fuente": "https://www.letrap.com.ar/politica/un-acto-fe-olor-politica-dante-gebel-prepara-un-show-masivo-el-estadio-velez-n5426406/amp",
       "notas": "Superclásico de la Juventud (30 años), acto religioso; entradas a $20.000 (campo) a beneficio, según Letra P. Sin comunicado oficial ni horario."
+    },
+    {
+      "id": "lali-miranda-bom-2026-12-18",
+      "titulo": "Lali y Miranda! (BOM)",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+    },
+    {
+      "id": "lali-miranda-bom-2026-12-19",
+      "titulo": "Lali y Miranda! (BOM)",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
     }
   ]
 }
