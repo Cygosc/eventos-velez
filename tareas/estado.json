@@ -1,1 +1,7 @@
-{"fecha": "2026-12-06", "resultado": "ok", "eventos": 14, "resumen": "14 búsquedas. Se quitaron Babymetal y Omar Courtz (2 y 3/12) por antiguos y se agregaron los 3 shows de Lali y Miranda! (BOM) en Movistar Arena (17-19/12). La CGT anunció un paro de 4 h el lunes 21/12 de 10 a 14 sin movilización, por eso no se cargó como marcha.", "detalle": "WebFetch no se usó; todo vía WebSearch. Hora de Airbag (11/12) sigue sin confirmarse; una búsqueda mostró 20 h y otra 21 h. Dante Gebel en Vélez (18/12) sigue sin confirmación oficial."}
+{
+  "fecha": "2026-12-08",
+  "resultado": "ok",
+  "eventos": 17,
+  "resumen": "Se agregaron Dillom y Camionero (Ferro), K4os (Movistar Arena), Saramalacara (Obras), Rush (Movistar Arena, 15/1/2027) y Karol G (River, 5/2/2027); se borraron los eventos terminados. No se halló ninguna marcha ni corte programado nuevo con fecha; el paro de la CGT del 21/12 es sin movilización y no se cargó.",
+  "detalle": ""
+}

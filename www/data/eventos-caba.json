@@ -1,39 +1,6 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-08",
   "eventos": [
-    {
-      "id": "omar-courtz-2026-12-04",
-      "titulo": "Omar Courtz",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-04T20:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/omar-courtz-movistar-arena-argentina/",
-      "notas": "Indie Hoy: 20 h (Karlobag dice 19 h). Hora no oficial."
-    },
-    {
-      "id": "daniel-caesar-2026-12-05",
-      "titulo": "Daniel Caesar",
-      "tipo": "recital",
-      "lugar": "obras",
-      "inicio": "2026-12-05T19:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.ambito.com/espectaculos/daniel-caesar-llega-primera-vez-la-argentina-como-y-donde-comprar-las-entradas-el-show-n6306795",
-      "notas": "Son of Spergy Tour, primera vez en Argentina. También en Indie Hoy (19 h) y MDZ. Hora no oficial."
-    },
-    {
-      "id": "valentino-merlo-2026-12-05",
-      "titulo": "Valentino Merlo",
-      "tipo": "recital",
-      "lugar": "hipodromo",
-      "inicio": "2026-12-05T19:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/valentino-merlo-en-hipodromo-de-palermo/",
-      "notas": "Entradas por Planout. Una sola fuente; hora no oficial."
-    },
     {
       "id": "diego-torres-2026-12-06",
       "titulo": "Diego Torres",
@@ -101,6 +68,17 @@
       "notas": "Sexto show en River, reprogramado del 31/10 al 11/12 según Crónica; preventa BBVA. Hora sin publicar (21 h estimada)."
     },
     {
+      "id": "dillom-2026-12-12",
+      "titulo": "Dillom",
+      "tipo": "recital",
+      "lugar": "ferro",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
+      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+    },
+    {
       "id": "slayer-2026-12-14",
       "titulo": "Slayer + Kreator",
       "tipo": "recital",
@@ -110,6 +88,17 @@
       "confirmado": true,
       "fuente": "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
       "notas": "Reign in Blood 40 aniversario, único show en Argentina. También en Tiempo Argentino, Indie Hoy y Blabbermouth. 21 h según listados."
+    },
+    {
+      "id": "k4os-2026-12-15",
+      "titulo": "K4os",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-15T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/k4os-en-movistar-arena/",
+      "notas": "Una sola fuente (Indie Hoy); hora estimada."
     },
     {
       "id": "lali-miranda-bom-2026-12-17",
@@ -145,6 +134,17 @@
       "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
     },
     {
+      "id": "saramalacara-2026-12-18",
+      "titulo": "Saramalacara",
+      "tipo": "recital",
+      "lugar": "obras",
+      "inicio": "2026-12-18T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/saramalacara-en-obras/",
+      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+    },
+    {
       "id": "lali-miranda-bom-2026-12-19",
       "titulo": "Lali y Miranda! (BOM)",
       "tipo": "recital",
@@ -154,6 +154,39 @@
       "confirmado": true,
       "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
       "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+    },
+    {
+      "id": "camionero-2026-12-19",
+      "titulo": "Camionero",
+      "tipo": "recital",
+      "lugar": "ferro",
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/camionero-en-ferro/",
+      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+    },
+    {
+      "id": "rush-2027-01-15",
+      "titulo": "Rush",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-01-15T20:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://indiehoy.com/agenda/rush-argentina-2027-entradas/",
+      "notas": "Fifty Something Tour. Eventworld, Indie Hoy y Rio Times coinciden en fecha y lugar; horas contradictorias (17 h / 19 h)."
+    },
+    {
+      "id": "karol-g-2027-02-05",
+      "titulo": "Karol G",
+      "tipo": "recital",
+      "lugar": "river",
+      "inicio": "2027-02-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/karol-g-en-argentina/",
+      "notas": "Una sola fuente (Indie Hoy); hora estimada."
     }
   ]
 }
