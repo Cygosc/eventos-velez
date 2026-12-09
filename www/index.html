@@ -44,6 +44,7 @@
       <h2>Próximos eventos <span id="cuantos" class="cuantos"></span></h2>
       <ul id="lista" class="lista"></ul>
       <p class="nota">Se actualiza todos los martes, jueves y domingos.</p>
+      <button id="recomendar" class="recomendar" type="button">📲 Recomendá la app a tus amigos</button>
       <button id="cafecito" class="cafecito" type="button" hidden>☕ ¿Te sirve la app? Invitame un cafecito</button>
     </section>
 
@@ -79,6 +80,27 @@
       </div>
     </form>
   </div>
+
+  <!-- Compartir un corte, una alerta o la app -->
+  <div id="compartir" class="dialogo" hidden>
+    <div class="dialogo-caja" role="dialog" aria-labelledby="compartir-titulo">
+      <h3 id="compartir-titulo">Compartir</h3>
+      <p id="compartir-vista" class="compartir-vista"></p>
+      <div class="compartir-opciones">
+        <button type="button" data-red="whatsapp"><span class="red" style="--c:#25d366">💬</span>WhatsApp</button>
+        <button type="button" data-red="telegram"><span class="red" style="--c:#229ed9">✈️</span>Telegram</button>
+        <button type="button" data-red="x"><span class="red" style="--c:#111">𝕏</span>X</button>
+        <button type="button" data-red="facebook"><span class="red" style="--c:#1877f2">f</span>Facebook</button>
+        <button type="button" data-red="copiar"><span class="red" style="--c:#5b6b7f">📋</span>Copiar texto</button>
+        <button type="button" data-red="link"><span class="red" style="--c:#1d5fbf">🔗</span>Copiar link</button>
+        <button type="button" data-red="mas"><span class="red" style="--c:#7a5bd1">⋯</span>Más opciones</button>
+      </div>
+      <div class="dialogo-botones">
+        <button type="button" id="compartir-cerrar">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
 
   <script src="vendor/leaflet.js"></script>
   <script src="app.js"></script>

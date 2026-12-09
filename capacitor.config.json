@@ -18,6 +18,6 @@
   },
   "android": {
     "adjustMarginsForEdgeToEdge": "force",
-    "appendUserAgent": "CortesCABA/1.6 (+https://github.com/Cygosc/eventos-velez)"
+    "appendUserAgent": "CortesCABA/1.7 (+https://github.com/Cygosc/eventos-velez)"
   }
 }

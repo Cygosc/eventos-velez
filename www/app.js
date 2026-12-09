@@ -928,7 +928,7 @@ function dibujarAlertas() {
   const vigentes = alertasVigentes(puntos);
   const caja = $("#alertas");
   caja.hidden = !vigentes.length;
-  caja.innerHTML = vigentes.map((a) => `
+  caja.innerHTML = vigentes.map((a, i) => `
     <details class="alerta-smn ${a.nivel}">
       <summary>${esc(tituloAlerta(a))}
         <small>${a.desde && Date.parse(a.desde) > Date.now() ? `Desde ${fmtCorto.format(new Date(a.desde))} · ` : ""}Hasta ${fmtCorto.format(new Date(a.hasta))} · ${a.afecta.length ? `cerca de ${esc(enumerar(a.afecta))}` : "en CABA"}</small>
@@ -936,7 +936,10 @@ function dibujarAlertas() {
       ${a.descripcion ? `<p>${esc(a.descripcion)}</p>` : ""}
       ${a.instruccion ? `<p><b>Qué hacer:</b> ${esc(a.instruccion)}</p>` : ""}
       <p><a href="${esc(a.web)}" target="_blank" rel="noopener">Ver en el Servicio Meteorológico Nacional</a></p>
+      <button type="button" class="btn-compartir" data-alerta="${i}">📤 Compartir alerta</button>
     </details>`).join("");
+  caja.querySelectorAll("[data-alerta]").forEach((b) =>
+    b.addEventListener("click", () => abrirCompartir(compartibleAlerta(vigentes[b.dataset.alerta]))));
   capaAlertas.clearLayers();
   for (const a of vigentes) {
     const c = NIVEL_ALERTA[a.nivel].color;
@@ -1024,7 +1027,9 @@ function seleccionar(ev, centrar) {
     ${callesEst.length ? `<p class="estimado">Calles que probablemente se corten (alrededor del lugar): ${callesEst.map(esc).join(", ")}.</p>` : ""}
     ${!ev.tramos.length ? "<p class='estimado'>Todavía no hay calles publicadas para este evento.</p>" : ""}
     ${ev.notas ? `<div>${esc(ev.notas)}</div>` : ""}
-    ${ev.fuente ? `<a href="${esc(ev.fuente)}" target="_blank" rel="noopener">Ver fuente</a>` : ""}`;
+    ${ev.fuente ? `<a href="${esc(ev.fuente)}" target="_blank" rel="noopener">Ver fuente</a>` : ""}
+    <button type="button" class="btn-compartir">📤 Compartir este corte</button>`;
+  det.querySelector(".btn-compartir").addEventListener("click", () => abrirCompartir(compartibleEvento(ev)));
 }
 
 function refrescar() {
@@ -1175,6 +1180,120 @@ if (CAFECITO_URL) {
   b.hidden = false;
   b.addEventListener("click", () => abrirAfuera(CAFECITO_URL));
 }
+
+// ===================== Compartir =====================
+// Cada corte y cada alerta del SMN se pueden compartir; el mensaje termina con el link a Play Store para que
+// quien lo recibe baje la app. En la APK "Más opciones" abre el menú de Android (plugin @capacitor/share), que
+// incluye Instagram, Gmail, SMS y el resto de las apps instaladas.
+const PLAY_URL = "https://play.google.com/store/apps/details?id=ar.cygosc.cortescaba";
+const INVITACION = "📲 Mirá todos los cortes de CABA y recibí avisos con la app gratis Cortes CABA:";
+const RECOMENDACION = "Te recomiendo Cortes CABA 🚧: muestra en un mapa las calles que se cortan en la Ciudad por partidos, " +
+  "recitales, marchas y obras, y te avisa antes si hay cortes cerca de tu casa o tu trabajo. Además avisa las alertas " +
+  "del Servicio Meteorológico. Es gratis.";
+const SHARE = window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins.Share : null;
+const mayuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const recortar = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
+
+// Cada contenido: titulo (del menú), cuerpo (sin el link) y corto (para X, que admite 280 caracteres).
+function compartibleEvento(ev) {
+  const l = [`${TIPOS[ev.tipo].icono} ${ev.titulo}`];
+  if (ev.donde) l.push(`📍 ${ev.donde}${ev.barrio && ev.barrio !== ev.donde ? ` · ${ev.barrio}` : ""}`);
+  if (!ev.obra) l.push(`📅 ${mayuscula(fmtDia.format(ev.inicio))}${ev.horaConfirmada ? `, ${fmtHora.format(ev.inicio)} h` : " (hora a confirmar)"}`);
+  l.push(`🚧 ${textoVentana(ev)}`);
+  const oficiales = [...new Set(ev.tramos.filter((c) => c.tipo !== "estimado").map((c) => c.calle))];
+  const estimadas = [...new Set(ev.tramos.filter((c) => c.tipo === "estimado").map((c) => c.calle))];
+  const calles = oficiales.length ? oficiales : estimadas;
+  if (calles.length) {
+    l.push(`${oficiales.length ? "Calles cortadas" : "Calles que probablemente se corten"}: ${calles.slice(0, 8).join(", ")}${calles.length > 8 ? "…" : ""}`);
+  }
+  const corto = [l[0], ev.donde ? `📍 ${ev.donde}` : "", `🚧 ${textoVentana(ev)}`].filter(Boolean).join("\n");
+  return { titulo: "Compartir corte", cuerpo: l.join("\n"), corto };
+}
+
+function compartibleAlerta(a) {
+  const futura = a.desde && Date.parse(a.desde) > Date.now();
+  const cuando = `${futura ? `Desde ${fmtCorto.format(new Date(a.desde))} · ` : ""}Hasta ${fmtCorto.format(new Date(a.hasta))}`;
+  const l = [`${tituloAlerta(a)} en CABA`, `🕒 ${cuando}`];
+  if (a.descripcion) l.push(recortar(a.descripcion, 300));
+  if (a.instruccion) l.push(`Qué hacer: ${recortar(a.instruccion, 200)}`);
+  if (a.web) l.push(`Más info: ${a.web}`);
+  return { titulo: "Compartir alerta", cuerpo: l.join("\n"), corto: `${l[0]}\n🕒 ${cuando}` };
+}
+
+const compartibleApp = () => ({ titulo: "Recomendar la app", cuerpo: "", corto: "Cortes CABA 🚧: los cortes de calles de la Ciudad en un mapa, con avisos. Gratis." });
+
+// Texto completo: el contenido y, al final, la invitación con el link a Play Store.
+function textoCompleto(c) {
+  return c.cuerpo ? `${c.cuerpo}\n\n${INVITACION}\n${PLAY_URL}` : `${RECOMENDACION}\n${PLAY_URL}`;
+}
+
+async function copiar(texto) {
+  try {
+    await navigator.clipboard.writeText(texto);
+    return true;
+  } catch {
+    // Respaldo para WebViews sin acceso al portapapeles asíncrono.
+    const t = document.createElement("textarea");
+    t.value = texto;
+    t.setAttribute("readonly", "");
+    t.style.cssText = "position:fixed;opacity:0;top:0;left:0";
+    document.body.appendChild(t);
+    t.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch {}
+    t.remove();
+    return ok;
+  }
+}
+
+let timerToast = null;
+function toast(texto) {
+  const t = $("#toast");
+  t.textContent = texto;
+  t.hidden = false;
+  clearTimeout(timerToast);
+  timerToast = setTimeout(() => { t.hidden = true; }, 2800);
+}
+
+const enc = encodeURIComponent;
+const OPCIONES_COMPARTIR = {
+  whatsapp: (c) => abrirAfuera(`https://wa.me/?text=${enc(textoCompleto(c))}`),
+  telegram: (c) => abrirAfuera(`https://t.me/share/url?url=${enc(PLAY_URL)}&text=${enc(c.cuerpo ? `${c.cuerpo}\n\n${INVITACION}` : RECOMENDACION)}`),
+  x: (c) => abrirAfuera(`https://x.com/intent/post?text=${enc(`${c.corto}\n\n📲 Cortes CABA: ${PLAY_URL}`)}`),
+  // Facebook no deja precargar texto: se copia para pegarlo en la publicación.
+  facebook: async (c) => {
+    if (await copiar(textoCompleto(c))) toast("Texto copiado: pegalo en tu publicación");
+    setTimeout(() => abrirAfuera(`https://www.facebook.com/sharer/sharer.php?u=${enc(PLAY_URL)}`), 600);
+  },
+  copiar: async (c) => toast((await copiar(textoCompleto(c))) ? "Texto copiado ✔" : "No se pudo copiar"),
+  link: async () => toast((await copiar(PLAY_URL)) ? "Link de la app copiado ✔" : "No se pudo copiar"),
+  mas: async (c) => {
+    const texto = textoCompleto(c);
+    try {
+      if (SHARE) await SHARE.share({ title: "Cortes CABA", text: texto, dialogTitle: c.titulo });
+      else if (navigator.share) await navigator.share({ title: "Cortes CABA", text: texto });
+      else OPCIONES_COMPARTIR.copiar(c);
+    } catch {} // el usuario cerró el menú sin elegir
+  },
+};
+
+let compartiendo = null;
+function abrirCompartir(c) {
+  compartiendo = c;
+  $("#compartir-titulo").textContent = c.titulo;
+  $("#compartir-vista").textContent = textoCompleto(c);
+  $("#compartir").hidden = false;
+}
+const cerrarCompartir = () => { $("#compartir").hidden = true; compartiendo = null; };
+$("#compartir-cerrar").addEventListener("click", cerrarCompartir);
+$("#compartir").addEventListener("click", (e) => { if (e.target.id === "compartir") cerrarCompartir(); });
+document.querySelectorAll("#compartir [data-red]").forEach((b) => b.addEventListener("click", () => {
+  const c = compartiendo;
+  if (!c) return;
+  cerrarCompartir();
+  OPCIONES_COMPARTIR[b.dataset.red](c);
+}));
+$("#recomendar").addEventListener("click", () => abrirCompartir(compartibleApp()));
 
 async function iniciar() {
   actualizarBotonAvisos();

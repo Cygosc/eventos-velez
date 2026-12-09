@@ -10,7 +10,7 @@
 import fs from "node:fs";
 
 const SALIDA = process.argv[2] || "www/data/obras.json";
-const UA = "CortesCABA/1.6 (+https://github.com/Cygosc/eventos-velez)";
+const UA = "CortesCABA/1.7 (+https://github.com/Cygosc/eventos-velez)";
 // Páginas oficiales con mapas de My Maps incrustados. Se leen los mapas que tenga la página cada día, así que si la
 // Ciudad agrega o saca uno, se refleja solo. "etiqueta" se agrega al título de cada obra.
 const FUENTES = [

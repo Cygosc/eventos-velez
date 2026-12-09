@@ -9,7 +9,7 @@ const SALIDA = process.argv[2] || "www/data/alertas.json";
 // Cuántas corridas seguidas el SMN no respondió. La acción manda un mail cuando llega a 2 y otro cuando vuelve.
 const ESTADO = process.argv[3] || "tareas/smn-estado.json";
 const AVISAR_CON = 2;
-const UA = "CortesCABA/1.6 (+https://github.com/Cygosc/eventos-velez)";
+const UA = "CortesCABA/1.7 (+https://github.com/Cygosc/eventos-velez)";
 
 let estado = { fallasSeguidas: 0 };
 try { estado = JSON.parse(fs.readFileSync(ESTADO, "utf8")); } catch {}
