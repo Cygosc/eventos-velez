@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-10",
   "eventos": [
-    {
-      "id": "diego-torres-2026-12-06",
-      "titulo": "Diego Torres",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-06T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/diego-torres-movistar-arena-diciembre-2026/",
-      "notas": "Cierre de la gira Mi Norte & Mi Sur. También en Perfil y Crónica. 21 h según Indie Hoy."
-    },
     {
       "id": "angela-torres-2026-12-08",
       "titulo": "Ángela Torres",
@@ -79,15 +68,26 @@
       "notas": "Una sola fuente (Indie Hoy); hora estimada."
     },
     {
+      "id": "dillom-2026-12-13",
+      "titulo": "Dillom",
+      "tipo": "recital",
+      "lugar": "ferro",
+      "inicio": "2026-12-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
+      "notas": "Segunda fecha en Predio Ferro (12 y 13/12) según Indie Hoy; entradas por Enigma. Hora sin publicar (21 h estimada)."
+    },
+    {
       "id": "slayer-2026-12-14",
       "titulo": "Slayer + Kreator",
       "tipo": "recital",
       "lugar": "movistar",
       "inicio": "2026-12-14T21:00:00-03:00",
-      "horaConfirmada": false,
+      "horaConfirmada": true,
       "confirmado": true,
       "fuente": "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
-      "notas": "Reign in Blood 40 aniversario, único show en Argentina. También en Tiempo Argentino, Indie Hoy y Blabbermouth. 21 h según listados."
+      "notas": "Reign in Blood 40 aniversario, único show en Argentina. También en Tiempo Argentino, Indie Hoy y Blabbermouth. 21 h según listados. Puertas 18 h, show 21 h según Ámbito, Rio Times y Eventworld."
     },
     {
       "id": "k4os-2026-12-15",
