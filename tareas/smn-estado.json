@@ -1,3 +1,5 @@
 {
-  "fallasSeguidas": 0
+  "fallasSeguidas": 1,
+  "desde": "2026-12-10T18:53:35.572Z",
+  "error": "la respuesta no es el feed de alertas"
 }
