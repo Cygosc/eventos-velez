@@ -1,50 +1,6 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-13",
   "eventos": [
-    {
-      "id": "angela-torres-2026-12-08",
-      "titulo": "Ángela Torres",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-08T19:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/angela-torres-en-movistar-arena/",
-      "notas": "Gira No Me Olvides, primer Movistar Arena (8 y 9/12). Indie Hoy: 19 h; también Songkick y Crónica. Hora no oficial."
-    },
-    {
-      "id": "angela-torres-2026-12-09",
-      "titulo": "Ángela Torres",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-09T19:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/angela-torres-en-movistar-arena/",
-      "notas": "Gira No Me Olvides, primer Movistar Arena (8 y 9/12). Indie Hoy: 19 h; también Songkick y Crónica. Hora no oficial."
-    },
-    {
-      "id": "deep-purple-2026-12-10",
-      "titulo": "Deep Purple",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-10T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/deep-purple-en-argentina/",
-      "notas": "Confirmado en Eventworld, Indie Hoy y Karlobag. 21 h según Eventworld (otro listado dice 20 h); hora no oficial."
-    },
-    {
-      "id": "mana-2026-12-10",
-      "titulo": "Maná",
-      "tipo": "recital",
-      "lugar": "river",
-      "inicio": "2026-12-10T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/mana-argentina-river-2026-entradas/",
-      "notas": "Vivir Sin Aire Tour, única fecha en Argentina. 21 h según AllAccess (ticketera oficial), vía Indie Hoy y Rio Times. También La Nación."
-    },
     {
       "id": "airbag-2026-12-11",
       "titulo": "Airbag",
@@ -184,9 +140,31 @@
       "lugar": "river",
       "inicio": "2027-02-05T21:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/karol-g-en-argentina/",
-      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+      "confirmado": true,
+      "fuente": "https://lapaginamillonaria.com/river-plate/despues-de-los-tres-shows-de-lali-esposito-en-river-cuales-son-los-proximos-recitales-que-habra-en-el-estadio-monumental",
+      "notas": "Indie Hoy y La Página Millonaria coinciden en fecha y lugar; hora estimada."
+    },
+    {
+      "id": "reik-2027-02-14",
+      "titulo": "Reik",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-14T20:30:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.perfil.com/noticias/musica/reik-en-el-movistar-arena.phtml",
+      "notas": "Perfil y Eventworld coinciden en fecha y lugar; 20:30 h según Eventworld (no oficial)."
+    },
+    {
+      "id": "foo-fighters-2027-02-25",
+      "titulo": "Foo Fighters",
+      "tipo": "recital",
+      "lugar": "river",
+      "inicio": "2027-02-25T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://www.ambito.com/espectaculos/foo-fighters-vuelve-la-argentina-un-show-river-plate-como-y-donde-comprar-las-entradas-n6307777",
+      "notas": "Take Cover Tour, entradas por AllAccess; también La Nación, Infobae y Perfil. Hora estimada."
     }
   ]
 }
