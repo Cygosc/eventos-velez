@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-15",
   "eventos": [
-    {
-      "id": "airbag-2026-12-11",
-      "titulo": "Airbag",
-      "tipo": "recital",
-      "lugar": "river",
-      "inicio": "2026-12-11T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/airbag-vuelve-a-river-cuando-y-donde-comprar-las-entradas-para-su-sexto-show/",
-      "notas": "Sexto show en River, reprogramado del 31/10 al 11/12 según Crónica; preventa BBVA. Hora sin publicar (21 h estimada)."
-    },
-    {
-      "id": "dillom-2026-12-12",
-      "titulo": "Dillom",
-      "tipo": "recital",
-      "lugar": "ferro",
-      "inicio": "2026-12-12T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
-      "notas": "Una sola fuente (Indie Hoy); hora estimada."
-    },
     {
       "id": "dillom-2026-12-13",
       "titulo": "Dillom",
@@ -30,9 +8,9 @@
       "lugar": "ferro",
       "inicio": "2026-12-13T21:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/dillom-predio-ferro/",
-      "notas": "Segunda fecha en Predio Ferro (12 y 13/12) según Indie Hoy; entradas por Enigma. Hora sin publicar (21 h estimada)."
+      "confirmado": true,
+      "fuente": "https://www.bandsintown.com/e/109011777-dillom-at-estadio-de-ferro",
+      "notas": "Segunda fecha en Predio Ferro (Indie Hoy, Bandsintown, Ciudad). 21 h según varias fuentes."
     },
     {
       "id": "slayer-2026-12-14",
@@ -51,10 +29,21 @@
       "tipo": "recital",
       "lugar": "movistar",
       "inicio": "2026-12-15T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://www.somosohlala.com/espectaculos/musica/k4os-anuncia-su-primer-movistar-arena-cuando-sera-el-show-y-como-conseguir-entradas-nid25092026",
+      "notas": "Primer Movistar Arena; 21 h. Según El Destape y Pogo hay una segunda función el 16/12."
+    },
+    {
+      "id": "k4os-2026-12-16",
+      "titulo": "K4os (segunda función)",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-16T21:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/k4os-en-movistar-arena/",
-      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+      "fuente": "https://www.eldestapeweb.com/cultura/entradas-k4os-movistar-arena-2026-precios-fecha-cuando-toca-20269301482",
+      "notas": "Según El Destape y Pogo; otras fuentes solo mencionan el 15/12. Hora estimada."
     },
     {
       "id": "lali-miranda-bom-2026-12-17",
@@ -73,10 +62,10 @@
       "tipo": "evento",
       "lugar": "velez",
       "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://www.letrap.com.ar/politica/un-acto-fe-olor-politica-dante-gebel-prepara-un-show-masivo-el-estadio-velez-n5426406/amp",
-      "notas": "Superclásico de la Juventud (30 años), acto religioso; entradas a $20.000 (campo) a beneficio, según Letra P. Sin comunicado oficial ni horario."
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://www.ciudad.com.ar/espectaculos/2026/09/17/dante-gebel-vuelve-a-velez-con-un-show-especial-por-los-30-anos-de-el-superclasico-de-la-juventud/",
+      "notas": "Superclásico de la Juventud (30 años), evento religioso; 21 h, entradas por All Access."
     },
     {
       "id": "lali-miranda-bom-2026-12-18",
@@ -94,11 +83,11 @@
       "titulo": "Saramalacara",
       "tipo": "recital",
       "lugar": "obras",
-      "inicio": "2026-12-18T21:00:00-03:00",
+      "inicio": "2026-12-18T20:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/saramalacara-en-obras/",
-      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+      "confirmado": true,
+      "fuente": "https://www.filo.news/noticia/2026/12/04/la-ejecucion-publica-de-saramalacara-sera-el-18-de-diciembre-en-el-estadio-obras",
+      "notas": "Cierre de gira; 20 h según Fulana y No son horas (Indie Hoy decía 21 h)."
     },
     {
       "id": "lali-miranda-bom-2026-12-19",
@@ -116,11 +105,11 @@
       "titulo": "Camionero",
       "tipo": "recital",
       "lugar": "ferro",
-      "inicio": "2026-12-19T21:00:00-03:00",
+      "inicio": "2026-12-19T20:00:00-03:00",
       "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://indiehoy.com/agenda/camionero-en-ferro/",
-      "notas": "Una sola fuente (Indie Hoy); hora estimada."
+      "confirmado": true,
+      "fuente": "https://billboard.ar/shows/camionero-va-por-su-show-mas-grande-cierra-el-ano-en-ferro/",
+      "notas": "Microestadio de Ferro (Av. Avellaneda 1240); 20 h según No son horas."
     },
     {
       "id": "rush-2027-01-15",
@@ -165,6 +154,40 @@
       "confirmado": true,
       "fuente": "https://www.ambito.com/espectaculos/foo-fighters-vuelve-la-argentina-un-show-river-plate-como-y-donde-comprar-las-entradas-n6307777",
       "notas": "Take Cover Tour, entradas por AllAccess; también La Nación, Infobae y Perfil. Hora estimada."
+    },
+    {
+      "id": "concierto-navidad-floralis-2026-12-18",
+      "titulo": "Concierto de Navidad en la Floralis",
+      "tipo": "evento",
+      "ubicacion": {
+        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
+        "barrio": "Recoleta",
+        "lat": -34.5818,
+        "lon": -58.3924
+      },
+      "inicio": "2026-12-18T18:00:00-03:00",
+      "fin": "2026-12-18T23:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
+    },
+    {
+      "id": "concierto-navidad-floralis-2026-12-19",
+      "titulo": "Concierto de Navidad en la Floralis",
+      "tipo": "evento",
+      "ubicacion": {
+        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
+        "barrio": "Recoleta",
+        "lat": -34.5818,
+        "lon": -58.3924
+      },
+      "inicio": "2026-12-19T18:00:00-03:00",
+      "fin": "2026-12-19T23:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
     }
   ]
 }
