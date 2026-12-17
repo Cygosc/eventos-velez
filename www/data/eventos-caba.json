@@ -1,49 +1,16 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-17",
   "eventos": [
-    {
-      "id": "dillom-2026-12-13",
-      "titulo": "Dillom",
-      "tipo": "recital",
-      "lugar": "ferro",
-      "inicio": "2026-12-13T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.bandsintown.com/e/109011777-dillom-at-estadio-de-ferro",
-      "notas": "Segunda fecha en Predio Ferro (Indie Hoy, Bandsintown, Ciudad). 21 h según varias fuentes."
-    },
-    {
-      "id": "slayer-2026-12-14",
-      "titulo": "Slayer + Kreator",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-14T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.ambito.com/espectaculos/slayer-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6283016",
-      "notas": "Reign in Blood 40 aniversario, único show en Argentina. También en Tiempo Argentino, Indie Hoy y Blabbermouth. 21 h según listados. Puertas 18 h, show 21 h según Ámbito, Rio Times y Eventworld."
-    },
-    {
-      "id": "k4os-2026-12-15",
-      "titulo": "K4os",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-15T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.somosohlala.com/espectaculos/musica/k4os-anuncia-su-primer-movistar-arena-cuando-sera-el-show-y-como-conseguir-entradas-nid25092026",
-      "notas": "Primer Movistar Arena; 21 h. Según El Destape y Pogo hay una segunda función el 16/12."
-    },
     {
       "id": "k4os-2026-12-16",
       "titulo": "K4os (segunda función)",
       "tipo": "recital",
       "lugar": "movistar",
       "inicio": "2026-12-16T21:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": false,
-      "fuente": "https://www.eldestapeweb.com/cultura/entradas-k4os-movistar-arena-2026-precios-fecha-cuando-toca-20269301482",
-      "notas": "Según El Destape y Pogo; otras fuentes solo mencionan el 15/12. Hora estimada."
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/k4os-dos-movistar-arena-agotados-para-cerrar-la-era-4ever/",
+      "notas": "Segunda función agotada, 21 h (Crónica, El Destape, Pogo)."
     },
     {
       "id": "lali-miranda-bom-2026-12-17",
@@ -51,10 +18,38 @@
       "tipo": "recital",
       "lugar": "movistar",
       "inicio": "2026-12-17T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
+    },
+    {
+      "id": "concierto-navidad-floralis-2026-12-18",
+      "titulo": "Concierto de Navidad en la Floralis",
+      "tipo": "evento",
+      "ubicacion": {
+        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
+        "barrio": "Recoleta",
+        "lat": -34.5818,
+        "lon": -58.3924
+      },
+      "inicio": "2026-12-18T18:00:00-03:00",
+      "fin": "2026-12-18T23:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
+    },
+    {
+      "id": "saramalacara-2026-12-18",
+      "titulo": "Saramalacara",
+      "tipo": "recital",
+      "lugar": "obras",
+      "inicio": "2026-12-18T20:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": true,
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+      "fuente": "https://www.filo.news/noticia/2026/12/04/la-ejecucion-publica-de-saramalacara-sera-el-18-de-diciembre-en-el-estadio-obras",
+      "notas": "Cierre de gira; 20 h según Fulana y No son horas (Indie Hoy decía 21 h). Una nota dice 21 h; la mayoría 20 h."
     },
     {
       "id": "dante-gebel-2026-12-18",
@@ -73,32 +68,56 @@
       "tipo": "recital",
       "lugar": "movistar",
       "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": false,
+      "horaConfirmada": true,
       "confirmado": true,
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
     },
     {
-      "id": "saramalacara-2026-12-18",
-      "titulo": "Saramalacara",
-      "tipo": "recital",
-      "lugar": "obras",
-      "inicio": "2026-12-18T20:00:00-03:00",
-      "horaConfirmada": false,
+      "id": "anillo-la-pampa-illia-cantilo-2026-12-18",
+      "titulo": "Cortes Autopista Illia, Cantilo y Paseo del Bajo (Anillo La Pampa)",
+      "tipo": "corte",
+      "ubicacion": {
+        "nombre": "AU Illia / Av. Cantilo / Paseo del Bajo (Retiro)",
+        "barrio": "Retiro / Palermo",
+        "lat": -34.5835,
+        "lon": -58.401
+      },
+      "inicio": "2026-12-18T22:00:00-03:00",
+      "fin": "2026-12-21T14:00:00-03:00",
+      "horaConfirmada": true,
       "confirmado": true,
-      "fuente": "https://www.filo.news/noticia/2026/12/04/la-ejecucion-publica-de-saramalacara-sera-el-18-de-diciembre-en-el-estadio-obras",
-      "notas": "Cierre de gira; 20 h según Fulana y No son horas (Indie Hoy decía 21 h)."
+      "fuente": "https://www.ambito.com/informacion-general/anillo-la-pampa-habra-cortes-nocturnos-la-autopista-illia-cantilo-y-paseo-del-el-fin-semana-n6354789",
+      "notas": "Cortes totales nocturnos 22 a 8 h (vie 18 y sáb 19) y dom 20 22 h a lun 21 10 h, sentido norte; calzada reducida en Cantilo de día. Las fuentes difieren si termina a las 10 o a las 14 del lunes."
     },
     {
-      "id": "lali-miranda-bom-2026-12-19",
-      "titulo": "Lali y Miranda! (BOM)",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-19T21:00:00-03:00",
+      "id": "marcha-2001-25-anos-2026-12-19",
+      "titulo": "Marcha a 25 años del 19 y 20 de diciembre de 2001",
+      "tipo": "marcha",
+      "lugar": "plazamayo",
+      "inicio": "2026-12-19T15:00:00-03:00",
+      "fin": "2026-12-19T20:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": true,
-      "fuente": "https://www.americatv.com.pe/noticias/espectaculos/miranda-y-lali-esposito-juntos-primera-vez-lima-n524298",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12), según América TV y Banco Provincia. Hora estimada, no oficial."
+      "fuente": "https://www.laizquierdadiario.com/A-25-anos-del-2001-este-19-seamos-miles-en-Plaza-de-Mayo",
+      "notas": "Concentración 15 h en Av. de Mayo y 9 de Julio y marcha a Plaza de Mayo (La Izquierda Diario, Anred). Una nota menciona otra columna a las 18 h; fin estimado."
+    },
+    {
+      "id": "concierto-navidad-floralis-2026-12-19",
+      "titulo": "Concierto de Navidad en la Floralis",
+      "tipo": "evento",
+      "ubicacion": {
+        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
+        "barrio": "Recoleta",
+        "lat": -34.5818,
+        "lon": -58.3924
+      },
+      "inicio": "2026-12-19T18:00:00-03:00",
+      "fin": "2026-12-19T23:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
+      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
     },
     {
       "id": "camionero-2026-12-19",
@@ -110,6 +129,45 @@
       "confirmado": true,
       "fuente": "https://billboard.ar/shows/camionero-va-por-su-show-mas-grande-cierra-el-ano-en-ferro/",
       "notas": "Microestadio de Ferro (Av. Avellaneda 1240); 20 h según No son horas."
+    },
+    {
+      "id": "lali-miranda-bom-2026-12-19",
+      "titulo": "Lali y Miranda! (BOM)",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
+      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
+    },
+    {
+      "id": "desfile-navidad-rosedal-2026-12-20",
+      "titulo": "Desfile de Navidad en el Rosedal de Palermo",
+      "tipo": "evento",
+      "ubicacion": {
+        "nombre": "Rosedal de Palermo (Av. Iraola e Infanta Isabel)",
+        "barrio": "Palermo",
+        "lat": -34.5686,
+        "lon": -58.413
+      },
+      "inicio": "2026-12-20T19:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://bairessecreta.com/desfile-navidad-buenos-aires/",
+      "notas": "Gratuito. Si llueve pasa al lunes 21/12 (Ohlalá, Baires Secreta)."
+    },
+    {
+      "id": "san-silvestre-2026-12-31",
+      "titulo": "San Silvestre Buenos Aires 8K",
+      "tipo": "corte",
+      "lugar": "obelisco",
+      "inicio": "2026-12-31T07:30:00-03:00",
+      "fin": "2026-12-31T10:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": true,
+      "fuente": "https://sansilvestrebuenosaires.com/2026/",
+      "notas": "Largada y llegada en 9 de Julio y Perón. Hora 7:30 según la mayoría (otra fuente 8 h). Cortes oficiales de 2026 aún no publicados; en 2025 fue corte total de 6 a 9 h."
     },
     {
       "id": "rush-2027-01-15",
@@ -154,40 +212,6 @@
       "confirmado": true,
       "fuente": "https://www.ambito.com/espectaculos/foo-fighters-vuelve-la-argentina-un-show-river-plate-como-y-donde-comprar-las-entradas-n6307777",
       "notas": "Take Cover Tour, entradas por AllAccess; también La Nación, Infobae y Perfil. Hora estimada."
-    },
-    {
-      "id": "concierto-navidad-floralis-2026-12-18",
-      "titulo": "Concierto de Navidad en la Floralis",
-      "tipo": "evento",
-      "ubicacion": {
-        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
-        "barrio": "Recoleta",
-        "lat": -34.5818,
-        "lon": -58.3924
-      },
-      "inicio": "2026-12-18T18:00:00-03:00",
-      "fin": "2026-12-18T23:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
-      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
-    },
-    {
-      "id": "concierto-navidad-floralis-2026-12-19",
-      "titulo": "Concierto de Navidad en la Floralis",
-      "tipo": "evento",
-      "ubicacion": {
-        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
-        "barrio": "Recoleta",
-        "lat": -34.5818,
-        "lon": -58.3924
-      },
-      "inicio": "2026-12-19T18:00:00-03:00",
-      "fin": "2026-12-19T23:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
-      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
     }
   ]
 }
