@@ -1,28 +1,6 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-20",
   "eventos": [
-    {
-      "id": "k4os-2026-12-16",
-      "titulo": "K4os (segunda función)",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-16T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.cronica.com.ar/elcanaldelamusica/noticias/k4os-dos-movistar-arena-agotados-para-cerrar-la-era-4ever/",
-      "notas": "Segunda función agotada, 21 h (Crónica, El Destape, Pogo)."
-    },
-    {
-      "id": "lali-miranda-bom-2026-12-17",
-      "titulo": "Lali y Miranda! (BOM)",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-17T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
-    },
     {
       "id": "concierto-navidad-floralis-2026-12-18",
       "titulo": "Concierto de Navidad en la Floralis",
@@ -87,8 +65,8 @@
       "fin": "2026-12-21T14:00:00-03:00",
       "horaConfirmada": true,
       "confirmado": true,
-      "fuente": "https://www.ambito.com/informacion-general/anillo-la-pampa-habra-cortes-nocturnos-la-autopista-illia-cantilo-y-paseo-del-el-fin-semana-n6354789",
-      "notas": "Cortes totales nocturnos 22 a 8 h (vie 18 y sáb 19) y dom 20 22 h a lun 21 10 h, sentido norte; calzada reducida en Cantilo de día. Las fuentes difieren si termina a las 10 o a las 14 del lunes."
+      "fuente": "https://buenosaires.gob.ar/noticias/cortes-nocturnos-en-au-illia-av-cantilo-y-paseo-del-bajo-por-obras-relacionadas-anillo-0",
+      "notas": "Cortes totales nocturnos 22 a 8 h (vie 18 y sáb 19) y dom 20 22 h a lun 21 5 h, sentido norte (Illia, parte de Cantilo y Paseo del Bajo); restricciones hasta el mediodía y circulación total a las 14 h del lunes según la Ciudad. Dellepiane cortada en ambos sentidos el sábado 19 por demolición de pasarela."
     },
     {
       "id": "marcha-2001-25-anos-2026-12-19",
@@ -158,6 +136,23 @@
       "notas": "Gratuito. Si llueve pasa al lunes 21/12 (Ohlalá, Baires Secreta)."
     },
     {
+      "id": "ate-aeroparque-2026-12-21",
+      "titulo": "Paro y movilización de ATE a Aeroparque",
+      "tipo": "marcha",
+      "ubicacion": {
+        "nombre": "Costanera y Salguero → Aeroparque Jorge Newbery",
+        "barrio": "Palermo",
+        "lat": -34.5586,
+        "lon": -58.4119
+      },
+      "inicio": "2026-12-21T11:00:00-03:00",
+      "fin": "2026-12-21T15:00:00-03:00",
+      "horaConfirmada": true,
+      "confirmado": true,
+      "fuente": "https://ate.org.ar/261217-paro-aeroparque/",
+      "notas": "Concentración 11 h en Costanera y Salguero y marcha a Aeroparque (ATE, iProfesional, Perfil, MDZ). El mismo día la CGT hace paro de 10 a 14 h sin movilización central, con protestas en accesos a CABA y rutas (La Nación). Hora de fin estimada."
+    },
+    {
       "id": "san-silvestre-2026-12-31",
       "titulo": "San Silvestre Buenos Aires 8K",
       "tipo": "corte",
@@ -174,11 +169,22 @@
       "titulo": "Rush",
       "tipo": "recital",
       "lugar": "movistar",
-      "inicio": "2027-01-15T20:00:00-03:00",
+      "inicio": "2027-01-15T21:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": true,
-      "fuente": "https://indiehoy.com/agenda/rush-argentina-2027-entradas/",
-      "notas": "Fifty Something Tour. Eventworld, Indie Hoy y Rio Times coinciden en fecha y lugar; horas contradictorias (17 h / 19 h)."
+      "fuente": "https://tequierover.com.ar/eventos/rush-movistar-arena-2027-01-15/",
+      "notas": "Fifty Something Tour. Confirmado por La Nación (agenda Movistar Arena 2027), Wikipedia y listados; 21 h según listados en español (otros decían 17/19/20 h, no oficial)."
+    },
+    {
+      "id": "chapeaux-2027-01-21",
+      "titulo": "Chapeaux",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-01-21T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
     },
     {
       "id": "karol-g-2027-02-05",
@@ -192,6 +198,72 @@
       "notas": "Indie Hoy y La Página Millonaria coinciden en fecha y lugar; hora estimada."
     },
     {
+      "id": "jack-johnson-2027-02-05",
+      "titulo": "Jack Johnson",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-05T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
+      "id": "maria-becerra-2027-02-06",
+      "titulo": "María Becerra",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-06T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
+      "id": "maria-becerra-2027-02-07",
+      "titulo": "María Becerra",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-07T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
+      "id": "tan-bionica-2027-02-11",
+      "titulo": "Tan Biónica",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-11T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
+      "id": "tan-bionica-2027-02-12",
+      "titulo": "Tan Biónica",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-12T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
+      "id": "pitbull-2027-02-13",
+      "titulo": "Pitbull",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-13T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
+    },
+    {
       "id": "reik-2027-02-14",
       "titulo": "Reik",
       "tipo": "recital",
@@ -201,6 +273,17 @@
       "confirmado": true,
       "fuente": "https://www.perfil.com/noticias/musica/reik-en-el-movistar-arena.phtml",
       "notas": "Perfil y Eventworld coinciden en fecha y lugar; 20:30 h según Eventworld (no oficial)."
+    },
+    {
+      "id": "laura-pausini-2027-02-17",
+      "titulo": "Laura Pausini",
+      "tipo": "recital",
+      "lugar": "movistar",
+      "inicio": "2027-02-17T21:00:00-03:00",
+      "horaConfirmada": false,
+      "confirmado": false,
+      "fuente": "https://www.lanacion.com.ar/espectaculos/quien-toca-hoy-en-el-movistar-arena-todos-los-recitales-y-shows-de-2027-nid16122026/",
+      "notas": "Fecha según la agenda 2027 de Movistar Arena publicada por La Nación; hora estimada, no confirmada."
     },
     {
       "id": "foo-fighters-2027-02-25",
