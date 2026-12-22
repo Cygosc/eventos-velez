@@ -1,56 +1,6 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-22",
   "eventos": [
-    {
-      "id": "concierto-navidad-floralis-2026-12-18",
-      "titulo": "Concierto de Navidad en la Floralis",
-      "tipo": "evento",
-      "ubicacion": {
-        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
-        "barrio": "Recoleta",
-        "lat": -34.5818,
-        "lon": -58.3924
-      },
-      "inicio": "2026-12-18T18:00:00-03:00",
-      "fin": "2026-12-18T23:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
-      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
-    },
-    {
-      "id": "saramalacara-2026-12-18",
-      "titulo": "Saramalacara",
-      "tipo": "recital",
-      "lugar": "obras",
-      "inicio": "2026-12-18T20:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.filo.news/noticia/2026/12/04/la-ejecucion-publica-de-saramalacara-sera-el-18-de-diciembre-en-el-estadio-obras",
-      "notas": "Cierre de gira; 20 h según Fulana y No son horas (Indie Hoy decía 21 h). Una nota dice 21 h; la mayoría 20 h."
-    },
-    {
-      "id": "dante-gebel-2026-12-18",
-      "titulo": "Dante Gebel",
-      "tipo": "evento",
-      "lugar": "velez",
-      "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.ciudad.com.ar/espectaculos/2026/09/17/dante-gebel-vuelve-a-velez-con-un-show-especial-por-los-30-anos-de-el-superclasico-de-la-juventud/",
-      "notas": "Superclásico de la Juventud (30 años), evento religioso; 21 h, entradas por All Access."
-    },
-    {
-      "id": "lali-miranda-bom-2026-12-18",
-      "titulo": "Lali y Miranda! (BOM)",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-18T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
-    },
     {
       "id": "anillo-la-pampa-illia-cantilo-2026-12-18",
       "titulo": "Cortes Autopista Illia, Cantilo y Paseo del Bajo (Anillo La Pampa)",
@@ -67,57 +17,6 @@
       "confirmado": true,
       "fuente": "https://buenosaires.gob.ar/noticias/cortes-nocturnos-en-au-illia-av-cantilo-y-paseo-del-bajo-por-obras-relacionadas-anillo-0",
       "notas": "Cortes totales nocturnos 22 a 8 h (vie 18 y sáb 19) y dom 20 22 h a lun 21 5 h, sentido norte (Illia, parte de Cantilo y Paseo del Bajo); restricciones hasta el mediodía y circulación total a las 14 h del lunes según la Ciudad. Dellepiane cortada en ambos sentidos el sábado 19 por demolición de pasarela."
-    },
-    {
-      "id": "marcha-2001-25-anos-2026-12-19",
-      "titulo": "Marcha a 25 años del 19 y 20 de diciembre de 2001",
-      "tipo": "marcha",
-      "lugar": "plazamayo",
-      "inicio": "2026-12-19T15:00:00-03:00",
-      "fin": "2026-12-19T20:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://www.laizquierdadiario.com/A-25-anos-del-2001-este-19-seamos-miles-en-Plaza-de-Mayo",
-      "notas": "Concentración 15 h en Av. de Mayo y 9 de Julio y marcha a Plaza de Mayo (La Izquierda Diario, Anred). Una nota menciona otra columna a las 18 h; fin estimado."
-    },
-    {
-      "id": "concierto-navidad-floralis-2026-12-19",
-      "titulo": "Concierto de Navidad en la Floralis",
-      "tipo": "evento",
-      "ubicacion": {
-        "nombre": "Plaza de las Naciones Unidas (Floralis Genérica)",
-        "barrio": "Recoleta",
-        "lat": -34.5818,
-        "lon": -58.3924
-      },
-      "inicio": "2026-12-19T18:00:00-03:00",
-      "fin": "2026-12-19T23:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://linda.buenosaires.gob.ar/eventos/concierto-de-navidad",
-      "notas": "Evento gratuito del Gobierno de la Ciudad, 18 a 23 h; El Cascanueces, pesebre y Papá Noel. Sin cortes publicados."
-    },
-    {
-      "id": "camionero-2026-12-19",
-      "titulo": "Camionero",
-      "tipo": "recital",
-      "lugar": "ferro",
-      "inicio": "2026-12-19T20:00:00-03:00",
-      "horaConfirmada": false,
-      "confirmado": true,
-      "fuente": "https://billboard.ar/shows/camionero-va-por-su-show-mas-grande-cierra-el-ano-en-ferro/",
-      "notas": "Microestadio de Ferro (Av. Avellaneda 1240); 20 h según No son horas."
-    },
-    {
-      "id": "lali-miranda-bom-2026-12-19",
-      "titulo": "Lali y Miranda! (BOM)",
-      "tipo": "recital",
-      "lugar": "movistar",
-      "inicio": "2026-12-19T21:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://www.quehacemos.com.ar/eventos/bom-lali-miranda-miranda-lali-76466",
-      "notas": "Tres fechas BOM en Movistar Arena (17, 18 y 19/12). Puertas 19 h, show 21 h según la ficha del show y notas de prensa. 17 y 18 agotadas."
     },
     {
       "id": "desfile-navidad-rosedal-2026-12-20",
@@ -173,7 +72,7 @@
       "horaConfirmada": false,
       "confirmado": true,
       "fuente": "https://tequierover.com.ar/eventos/rush-movistar-arena-2027-01-15/",
-      "notas": "Fifty Something Tour. Confirmado por La Nación (agenda Movistar Arena 2027), Wikipedia y listados; 21 h según listados en español (otros decían 17/19/20 h, no oficial)."
+      "notas": "Fifty Something Tour. Confirmado por La Nación (agenda Movistar Arena 2027), Wikipedia y listados; 21 h según listados en español (otros decían 17/19/20 h, no oficial). Otras fuentes: EventWorld 19 h, Gigora 17 h; sin hora oficial."
     },
     {
       "id": "chapeaux-2027-01-21",
@@ -191,11 +90,11 @@
       "titulo": "Karol G",
       "tipo": "recital",
       "lugar": "river",
-      "inicio": "2027-02-05T21:00:00-03:00",
+      "inicio": "2027-02-05T19:00:00-03:00",
       "horaConfirmada": false,
       "confirmado": true,
       "fuente": "https://lapaginamillonaria.com/river-plate/despues-de-los-tres-shows-de-lali-esposito-en-river-cuales-son-los-proximos-recitales-que-habra-en-el-estadio-monumental",
-      "notas": "Indie Hoy y La Página Millonaria coinciden en fecha y lugar; hora estimada."
+      "notas": "Indie Hoy y La Página Millonaria coinciden en fecha y lugar; 19 h según JamBase (no oficial)."
     },
     {
       "id": "jack-johnson-2027-02-05",
