@@ -1,56 +1,6 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-24",
   "eventos": [
-    {
-      "id": "anillo-la-pampa-illia-cantilo-2026-12-18",
-      "titulo": "Cortes Autopista Illia, Cantilo y Paseo del Bajo (Anillo La Pampa)",
-      "tipo": "corte",
-      "ubicacion": {
-        "nombre": "AU Illia / Av. Cantilo / Paseo del Bajo (Retiro)",
-        "barrio": "Retiro / Palermo",
-        "lat": -34.5835,
-        "lon": -58.401
-      },
-      "inicio": "2026-12-18T22:00:00-03:00",
-      "fin": "2026-12-21T14:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://buenosaires.gob.ar/noticias/cortes-nocturnos-en-au-illia-av-cantilo-y-paseo-del-bajo-por-obras-relacionadas-anillo-0",
-      "notas": "Cortes totales nocturnos 22 a 8 h (vie 18 y sáb 19) y dom 20 22 h a lun 21 5 h, sentido norte (Illia, parte de Cantilo y Paseo del Bajo); restricciones hasta el mediodía y circulación total a las 14 h del lunes según la Ciudad. Dellepiane cortada en ambos sentidos el sábado 19 por demolición de pasarela."
-    },
-    {
-      "id": "desfile-navidad-rosedal-2026-12-20",
-      "titulo": "Desfile de Navidad en el Rosedal de Palermo",
-      "tipo": "evento",
-      "ubicacion": {
-        "nombre": "Rosedal de Palermo (Av. Iraola e Infanta Isabel)",
-        "barrio": "Palermo",
-        "lat": -34.5686,
-        "lon": -58.413
-      },
-      "inicio": "2026-12-20T19:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://bairessecreta.com/desfile-navidad-buenos-aires/",
-      "notas": "Gratuito. Si llueve pasa al lunes 21/12 (Ohlalá, Baires Secreta)."
-    },
-    {
-      "id": "ate-aeroparque-2026-12-21",
-      "titulo": "Paro y movilización de ATE a Aeroparque",
-      "tipo": "marcha",
-      "ubicacion": {
-        "nombre": "Costanera y Salguero → Aeroparque Jorge Newbery",
-        "barrio": "Palermo",
-        "lat": -34.5586,
-        "lon": -58.4119
-      },
-      "inicio": "2026-12-21T11:00:00-03:00",
-      "fin": "2026-12-21T15:00:00-03:00",
-      "horaConfirmada": true,
-      "confirmado": true,
-      "fuente": "https://ate.org.ar/261217-paro-aeroparque/",
-      "notas": "Concentración 11 h en Costanera y Salguero y marcha a Aeroparque (ATE, iProfesional, Perfil, MDZ). El mismo día la CGT hace paro de 10 a 14 h sin movilización central, con protestas en accesos a CABA y rutas (La Nación). Hora de fin estimada."
-    },
     {
       "id": "san-silvestre-2026-12-31",
       "titulo": "San Silvestre Buenos Aires 8K",
@@ -193,7 +143,7 @@
       "horaConfirmada": false,
       "confirmado": true,
       "fuente": "https://www.ambito.com/espectaculos/foo-fighters-vuelve-la-argentina-un-show-river-plate-como-y-donde-comprar-las-entradas-n6307777",
-      "notas": "Take Cover Tour, entradas por AllAccess; también La Nación, Infobae y Perfil. Hora estimada."
+      "notas": "Take Cover Tour, entradas por AllAccess; teloneros Usted Señalemelo y Pacifica (Ámbito, La Nación, Infobae, Perfil, MDZ). Hora y puertas no publicadas; hora estimada."
     }
   ]
 }
