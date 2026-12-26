@@ -638,3 +638,7 @@ select:disabled { opacity: .55; }
   text-align: center;
 }
 .toast[hidden] { display: none; }
+
+/* Accesos a las páginas de Xibo Soluciones (mejora común a todas las APK) */
+.xibo-accesos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.xibo-accesos a { text-decoration: none; text-align: center; border-radius: 12px; margin: 0; }
