@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-31",
   "eventos": [
     {
       "id": "san-silvestre-2026-12-31",
@@ -8,10 +8,14 @@
       "lugar": "obelisco",
       "inicio": "2026-12-31T07:30:00-03:00",
       "fin": "2026-12-31T10:00:00-03:00",
-      "horaConfirmada": false,
+      "horaConfirmada": true,
       "confirmado": true,
-      "fuente": "https://sansilvestrebuenosaires.com/2026/",
-      "notas": "Largada y llegada en 9 de Julio y Perón. Hora 7:30 según la mayoría (otra fuente 8 h). Cortes oficiales de 2026 aún no publicados; en 2025 fue corte total de 6 a 9 h."
+      "fuente": "https://www.infobae.com/sociedad/2026/12/29/habra-cortes-y-desvios-el-ultimo-dia-del-ano-en-caba-por-una-carrera-donde-estara-cerrado-al-transito/",
+      "notas": "Largada 7:30 en 9 de Julio y Perón. Cortes según Infobae (29/12): Carlos Pellegrini entre Sarmiento y Av. de Mayo, corte total de 4 a 14 h; 9 de Julio (sentido norte) entre Sarmiento y Bartolomé Mitre, total hasta 14 h; Perón entre 9 de Julio y Carlos Pellegrini, total hasta 15 h; Rivadavia en ese tramo, parcial hasta 15 h. Durante la carrera (5:30 a 9:30) cortes momentáneos y sucesivos por 9 de Julio, Corrientes, Alem, Paseo Colón, Independencia, Irigoyen, Belgrano, Roca, Yrigoyen, Balcarce, Rivadavia, Sáenz Peña, Perón, Bolívar y Av. de Mayo. Tramos no dibujados (servidor de mapas sin conexión).",
+      "cortes": {
+        "desde": "2026-12-31T04:00:00-03:00",
+        "hasta": "2026-12-31T15:00:00-03:00"
+      }
     },
     {
       "id": "rush-2027-01-15",
